@@ -1,0 +1,28 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Solarman Device",
+        "description": "Configure your Solarman device for integration with Home Assistant.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "scan_interval": "Scan Interval"
+        },
+        "data_description": {
+          "host": "The IP address or hostname of the Solarman device.",
+          "port": "The TCP port of the Solarman device (default: 8080).",
+          "scan_interval": "The polling interval in seconds"
+        }
+      }
+    },
+    "error": {
+      "timeout": "Connection timed out",
+      "unknown": "Unexpected error occurred",
+      "cannot_connect": "Cannot connect to device"
+    },
+    "abort": {
+      "already_configured": "[%key:common::config_flow::abort::already_configured_device%]"
+    }
+  }
+}
