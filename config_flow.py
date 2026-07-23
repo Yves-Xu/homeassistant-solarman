@@ -53,7 +53,8 @@ class SolarmanConfigFlow(ConfigFlow, domain=DOMAIN):
 
                 if not errors:
                     return self.async_create_entry(
-                        title=f"{model} ({host})",
+                        # 设备返回的原始型号是 MR3D5，配置项标题按产品名称显示为 MR3-D5。
+                        title=f"{'MR3-D5' if model == 'MR3D5' else model} ({host})",
                         data={
                             "host": host,
                             "port": port,

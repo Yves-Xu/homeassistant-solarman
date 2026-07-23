@@ -31,14 +31,16 @@ class SolarmanEntity(CoordinatorEntity[SolarmanDeviceUpdateCoordinator]):
                 name = "Smart Plug"
             elif model in ("P1-2W", "P1-2W-C"):
                 name = "P1 Reader"
-            elif model == "gl meter":
-                name = "Meter"
+            # gl meter（MR1-D5-W/WR）和 MR3D5 在 HA 中统一显示为 Smart Meter。
+            elif model in ("gl meter", "MR3D5"):
+                name = "Smart Meter"
 
             self._attr_device_info = DeviceInfo(
                 identifiers={(DOMAIN, sn)},
                 name=name,
                 manufacturer="SOLARMAN",
                 sw_version=sw_version,
-                model=model, 
+                # MR3D5 是设备返回的原始型号，HA 中按产品名称显示为 MR3-D5。
+                model="MR3-D5" if model == "MR3D5" else model,
                 serial_number=sn,
             )

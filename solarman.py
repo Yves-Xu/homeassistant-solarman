@@ -87,7 +87,9 @@ class Solarman:
             "SP-2W-EU": "Plug.GetData",
             "P1-2W": "P1.JsonData",
             "P1-2W-C": "P1.JsonData",
-            "gl meter": "Meter.JsonData"
+            "gl meter": "Meter.JsonData",
+            # MR3D5 与现有电表设备使用相同的实时数据接口。
+            "MR3D5": "Meter.JsonData"
         }
 
         device_type = self.device_type
