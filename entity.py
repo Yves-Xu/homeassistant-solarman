@@ -29,7 +29,7 @@ class SolarmanEntity(CoordinatorEntity[SolarmanDeviceUpdateCoordinator]):
             name=""
             if model == "SP-2W-EU":
                 name = "Smart Plug"
-            elif model == "P1-2W":
+            elif model in ("P1-2W", "P1-2W-C"):
                 name = "P1 Reader"
             elif model == "gl meter":
                 name = "Meter"

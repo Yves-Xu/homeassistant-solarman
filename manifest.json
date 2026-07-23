@@ -1,7 +1,7 @@
 {
   "domain": "solarman",
   "name": "SOLARMAN",
-  "version": "1.0",
+  "version": "1.1.0",
   "requirements": [
   ],
   "codeowners": ["@solarmanpv"],
