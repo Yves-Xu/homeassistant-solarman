@@ -52,9 +52,16 @@ class SolarmanConfigFlow(ConfigFlow, domain=DOMAIN):
                 self._abort_if_unique_id_configured()
 
                 if not errors:
+                    # 只转换配置项标题，配置数据仍保存设备返回的原始型号。
+                    if model == "MR3D5":
+                        display_model = "MR3-D5"
+                    elif model == "NIR32-EU":
+                        display_model = "NIR-32-EU"
+                    else:
+                        display_model = model
+
                     return self.async_create_entry(
-                        # 设备返回的原始型号是 MR3D5，配置项标题按产品名称显示为 MR3-D5。
-                        title=f"{'MR3-D5' if model == 'MR3D5' else model} ({host})",
+                        title=f"{display_model} ({host})",
                         data={
                             "host": host,
                             "port": port,

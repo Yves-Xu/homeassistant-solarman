@@ -8,11 +8,14 @@
 
 ### 新增
 
+- 新增对 NIR-32-EU 红外读表器的 Home Assistant 监测支持。
 - 新增对 MR3-D5 智能电表的 Home Assistant 监测支持。
 - 新增对 P1-2W-C 设备的 Home Assistant 监测支持。
 
 ### 变更
 
+- NIR-32-EU 配置项现在显示产品型号和设备 IP 地址。
+- NIR-32-EU 设备页面的默认名称和型号均显示为 `NIR-32-EU`。
 - MR3-D5 配置项现在显示产品型号和设备 IP 地址。
 - MR3-D5 设备页面的默认名称显示为 `Smart Meter`，型号显示为
   `MR3-D5`。

@@ -89,7 +89,9 @@ class Solarman:
             "P1-2W-C": "P1.JsonData",
             "gl meter": "Meter.JsonData",
             # MR3D5 与现有电表设备使用相同的实时数据接口。
-            "MR3D5": "Meter.JsonData"
+            "MR3D5": "Meter.JsonData",
+            # 使用设备返回的原始型号匹配 NIR-32-EU，并复用现有电表数据接口和解析方式。
+            "NIR32-EU": "Meter.JsonData",
         }
 
         device_type = self.device_type

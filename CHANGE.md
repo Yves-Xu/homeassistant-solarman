@@ -8,11 +8,16 @@ Simplified Chinese version: [CHANGE.zh-CN.md](CHANGE.zh-CN.md)
 
 ### Added
 
+- Added Home Assistant monitoring support for NIR-32-EU infrared meter
+  readers.
 - Added Home Assistant monitoring support for MR3-D5 smart meters.
 - Added Home Assistant monitoring support for P1-2W-C devices.
 
 ### Changed
 
+- NIR-32-EU config entries display the product model and device IP address.
+- NIR-32-EU device pages use `NIR-32-EU` as both the default device name and
+  model.
 - MR3-D5 config entries now display the product model and device IP address.
 - MR3-D5 device pages display the default name `Smart Meter` and model
   `MR3-D5`.

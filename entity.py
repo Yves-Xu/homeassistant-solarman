@@ -34,13 +34,23 @@ class SolarmanEntity(CoordinatorEntity[SolarmanDeviceUpdateCoordinator]):
             # gl meter（MR1-D5-W/WR）和 MR3D5 在 HA 中统一显示为 Smart Meter。
             elif model in ("gl meter", "MR3D5"):
                 name = "Smart Meter"
+            elif model == "NIR32-EU":
+                # NIR-32-EU 的设备名称直接使用规范型号。
+                name = "NIR-32-EU"
+
+            # 只转换设备信息中的型号显示，不改变配置项保存的原始型号。
+            if model == "MR3D5":
+                display_model = "MR3-D5"
+            elif model == "NIR32-EU":
+                display_model = "NIR-32-EU"
+            else:
+                display_model = model
 
             self._attr_device_info = DeviceInfo(
                 identifiers={(DOMAIN, sn)},
                 name=name,
                 manufacturer="SOLARMAN",
                 sw_version=sw_version,
-                # MR3D5 是设备返回的原始型号，HA 中按产品名称显示为 MR3-D5。
-                model="MR3-D5" if model == "MR3D5" else model,
+                model=display_model,
                 serial_number=sn,
             )
