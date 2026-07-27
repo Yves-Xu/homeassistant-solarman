@@ -8,29 +8,13 @@ Simplified Chinese version: [CHANGE.zh-CN.md](CHANGE.zh-CN.md)
 
 ### Added
 
+- Added Home Assistant monitoring support for NIR-12-EU infrared meter
+  readers.
 - Added Home Assistant monitoring support for NIR-32-EU infrared meter
   readers.
 - Added Home Assistant monitoring support for MR3-D5 smart meters.
+- Added Home Assistant monitoring support for P1-2WR devices.
 - Added Home Assistant monitoring support for P1-2W-C devices.
-
-### Changed
-
-- NIR-32-EU config entries display the product model and device IP address.
-- NIR-32-EU device pages display the default name `IR Reader` and model
-  `NIR-32-EU`.
-- MR3-D5 config entries now display the product model and device IP address.
-- MR3-D5 device pages display the default name `Smart Meter` and model
-  `MR3-D5`.
-- The default name of existing MR1-D5-W/WR devices changes from `Meter` to
-  `Smart Meter`.
-- P1-2W-C devices display as `P1 Reader` in Home Assistant.
-
-### Compatibility and limits
-
-- Existing MR1-D5-W/WR devices do not need to be added again. Their entities
-  and historical data remain available.
-- User-assigned device names remain unchanged.
-- Other supported SOLARMAN devices retain their existing behavior.
 
 ## 1.0
 

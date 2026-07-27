@@ -85,12 +85,15 @@ class Solarman:
 
         api_map = {
             "SP-2W-EU": "Plug.GetData",
+            # P1 系列读表器使用统一的 P1 实时数据接口。
             "P1-2W": "P1.JsonData",
             "P1-2W-C": "P1.JsonData",
+            "P1-2WR": "P1.JsonData",
             "gl meter": "Meter.JsonData",
             # MR3D5 与现有电表设备使用相同的实时数据接口。
             "MR3D5": "Meter.JsonData",
-            # 使用设备返回的原始型号匹配 NIR-32-EU，并复用现有电表数据接口和解析方式。
+            # 使用设备返回的原始型号匹配 NIR 读表器，并复用现有电表数据接口和解析方式。
+            "NIR12-EU": "Meter.JsonData",
             "NIR32-EU": "Meter.JsonData",
         }
 

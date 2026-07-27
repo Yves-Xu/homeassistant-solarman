@@ -29,18 +29,21 @@ class SolarmanEntity(CoordinatorEntity[SolarmanDeviceUpdateCoordinator]):
             name=""
             if model == "SP-2W-EU":
                 name = "Smart Plug"
-            elif model in ("P1-2W", "P1-2W-C"):
+            # P1 系列读表器在 HA 中统一显示为 P1 Reader。
+            elif model in ("P1-2W", "P1-2W-C", "P1-2WR"):
                 name = "P1 Reader"
             # gl meter（MR1-D5-W/WR）和 MR3D5 在 HA 中统一显示为 Smart Meter。
             elif model in ("gl meter", "MR3D5"):
                 name = "Smart Meter"
-            elif model == "NIR32-EU":
-                # NIR-32-EU 与其他设备类型一样使用通用类别名称。
+            elif model in ("NIR12-EU", "NIR32-EU"):
+                # NIR 读表器与其他设备类型一样使用通用类别名称。
                 name = "IR Reader"
 
             # 只转换设备信息中的型号显示，不改变配置项保存的原始型号。
             if model == "MR3D5":
                 display_model = "MR3-D5"
+            elif model == "NIR12-EU":
+                display_model = "NIR-12-EU"
             elif model == "NIR32-EU":
                 display_model = "NIR-32-EU"
             else:

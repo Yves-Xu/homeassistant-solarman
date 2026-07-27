@@ -55,6 +55,8 @@ class SolarmanConfigFlow(ConfigFlow, domain=DOMAIN):
                     # 只转换配置项标题，配置数据仍保存设备返回的原始型号。
                     if model == "MR3D5":
                         display_model = "MR3-D5"
+                    elif model == "NIR12-EU":
+                        display_model = "NIR-12-EU"
                     elif model == "NIR32-EU":
                         display_model = "NIR-32-EU"
                     else:
