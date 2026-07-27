@@ -35,8 +35,8 @@ class SolarmanEntity(CoordinatorEntity[SolarmanDeviceUpdateCoordinator]):
             elif model in ("gl meter", "MR3D5"):
                 name = "Smart Meter"
             elif model == "NIR32-EU":
-                # NIR-32-EU 的设备名称直接使用规范型号。
-                name = "NIR-32-EU"
+                # NIR-32-EU 与其他设备类型一样使用通用类别名称。
+                name = "IR Reader"
 
             # 只转换设备信息中的型号显示，不改变配置项保存的原始型号。
             if model == "MR3D5":

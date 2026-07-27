@@ -16,8 +16,8 @@ Simplified Chinese version: [CHANGE.zh-CN.md](CHANGE.zh-CN.md)
 ### Changed
 
 - NIR-32-EU config entries display the product model and device IP address.
-- NIR-32-EU device pages use `NIR-32-EU` as both the default device name and
-  model.
+- NIR-32-EU device pages display the default name `IR Reader` and model
+  `NIR-32-EU`.
 - MR3-D5 config entries now display the product model and device IP address.
 - MR3-D5 device pages display the default name `Smart Meter` and model
   `MR3-D5`.
